@@ -1,0 +1,11 @@
+<component type="desktop-application">
+<id>io.github.NeoGen.MediaHub</id>
+<name>Media Hub</name>
+<summary>Controller-friendly media hub with TMDb metadata, trailers, and local media</summary>
+<metadata_license>MIT</metadata_license>
+<project_license>MIT</project_license>
+<description>
+<p>A living-room media center for movies, TV shows, trailers, home videos, home photos, and music.</p>
+</description>
+<launchable type="desktop-id">io.github.NeoGen.MediaHub.desktop</launchable>
+</component>
