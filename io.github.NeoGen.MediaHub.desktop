@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Media Hub
+Comment=Living-room media center with TMDb, trailers, mpv, and photo viewer
+Exec=media-hub
+Icon=io.github.NeoGen.MediaHub
+Terminal=false
+Type=Application
+Categories=AudioVideo;Video;
+StartupNotify=true
